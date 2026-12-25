@@ -1,6 +1,15 @@
 //PsiContextExtractor
 //Extracts targeted PSI context under `ReadAction` instead of blindly dumping the whole file
 
+/*
+Program Structure Interface is the IDE’s live, semantic representation of your code — essentially a rich syntax tree (PsiFile → PsiElement nodes) layered on top of the files in your project. Instead of treating code as plain text or raw strings, PSI lets a plugin understand structure and meaning directly:
+	- Find the exact scope at the user's cursor (e.g., walking up from a variable token to its enclosing method or class via PsiTreeUtil).
+	- Resolve references across files (e.g., jumping from a function call to its declaration via elem.reference?.resolve()).
+	- Inspect and safely edit code in a way that respects language syntax, formatting, and undo history.
+
+For the ContextGuard plugin, using PSI instead of regex or dumping whole files into an LLM prompt is what makes the context extraction accurate and compact, and directly mirrors what IntelliJ-based IDEs rely on under the hood.
+*/
+
 package com.contextguard.plugin
 
 import com.intellij.openapi.application.ReadAction

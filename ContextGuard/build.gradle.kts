@@ -24,8 +24,21 @@ dependencies {
     testImplementation(kotlin("test"))
 }
 
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(24))
+    }
+}
+
 kotlin {
     jvmToolchain(24)
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_23)
+    }
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.release.set(23)
 }
 
 intellijPlatform {

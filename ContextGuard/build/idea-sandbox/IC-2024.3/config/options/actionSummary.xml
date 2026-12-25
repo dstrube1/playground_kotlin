@@ -1,0 +1,79 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="1" l="1798233894168" />
+    </e>
+    <e n="$Undo">
+      <i c="1" l="1798233899622" />
+    </e>
+    <e n="EditorAddCaretPerSelectedLine">
+      <i c="2" l="1798234174810" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="2" l="1798233951229" />
+    </e>
+    <e n="EditorCut">
+      <i c="1" l="1798233949862" />
+    </e>
+    <e n="EditorDown">
+      <i c="1" l="1798233910976" />
+    </e>
+    <e n="EditorDownWithSelection">
+      <i c="7" l="1798233950677" />
+    </e>
+    <e n="EditorEnter">
+      <i c="7" l="1798234410286" />
+    </e>
+    <e n="EditorLeft">
+      <i c="1" l="1798233911890" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="1" l="1798234417570" />
+    </e>
+    <e n="EditorNextWord">
+      <i c="32" l="1798234405237" />
+    </e>
+    <e n="EditorPaste">
+      <i c="4" l="1798234380070" />
+    </e>
+    <e n="EditorPreviousWord">
+      <i c="3" l="1798234406600" />
+    </e>
+    <e n="EditorPreviousWordWithSelection">
+      <i c="2" l="1798234390703" />
+    </e>
+    <e n="EditorRight">
+      <i c="5" l="1798234396291" />
+    </e>
+    <e n="EditorRightWithSelection">
+      <i c="2" l="1798234386438" />
+    </e>
+    <e n="EditorUp">
+      <i c="3" l="1798234380950" />
+    </e>
+    <e n="Kotlin.NewFile">
+      <i c="1" l="1798233870580" />
+    </e>
+    <e n="NavBar-selectLeft">
+      <i c="1" l="1798233953704" />
+    </e>
+    <e n="NavBar-selectRight">
+      <i c="1" l="1798233954080" />
+    </e>
+    <e n="SaveAll">
+      <i c="1" l="1798234421894" />
+    </e>
+    <e n="ShowNavBar">
+      <i c="1" l="1798233951840" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="1" l="1798233644513" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveUpAction">
+      <i c="1" l="1798233953302" />
+    </e>
+    <e n="com.intellij.ui.dsl.builder.components.SegmentedButtonAction">
+      <i c="1" l="1798233783036" />
+    </e>
+  </component>
+</application>

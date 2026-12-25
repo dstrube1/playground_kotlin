@@ -1,0 +1,65 @@
+{
+  "appInfo" : {
+    "build" : "243.21565.193",
+    "buildDate" : "2024-11-13T01:46:00Z[UTC]",
+    "productCode" : "IC",
+    "generated" : "2026-12-25T21:24:51.30783Z",
+    "os" : "macOS 12.7.6",
+    "runtime" : "JetBrains s.r.o. 21.0.5 21.0.5+8-b631.16"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 8,
+    "maxNumberOfIndexingThreads" : 7,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "Scanning",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "ContextGuardTest",
+    "times" : {
+      "scanningReason" : "changes in: \"Library KotlinJavaRuntime (#4 class roots, #4 source roots)\"",
+      "scanningType" : "PARTIAL",
+      "scanningId" : 1,
+      "creatingIteratorsTime" : 0,
+      "concurrentHandlingWallTimeWithoutPauses" : 0,
+      "concurrentHandlingWallTimeWithPauses" : 0,
+      "concurrentHandlingSumOfThreadTimesWithPauses" : 513289146,
+      "concurrentIterationAndScannersApplicationSumOfThreadTimesWithPauses" : 224628168,
+      "concurrentFileCheckSumOfThreadTimesWithPauses" : 288506408,
+      "delayedPushPropertiesStageTime" : 0,
+      "indexExtensionsTime" : 30192272,
+      "dumbModeStart" : "2026-12-25T21:24:51.024418Z",
+      "dumbWallTimeWithPauses" : 281521723,
+      "dumbWallTimeWithoutPauses" : 281521723,
+      "updatingStart" : "2026-12-25T21:24:50.773914Z",
+      "updatingEnd" : "2026-12-25T21:24:51.305939723Z",
+      "totalWallTimeWithPauses" : 532025723,
+      "wallTimeOnPause" : 442000,
+      "wasInterrupted" : false,
+      "totalWallTimeWithoutPauses" : 531583723
+    },
+    "fileCount" : {
+      "numberOfFileProviders" : 1,
+      "numberOfScannedFiles" : 1431,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringScan" : 0,
+      "numberOfFilesScheduledForIndexingAfterScan" : 1431
+    },
+    "scanningStatistics" : [ {
+      "providerName" : "Library KotlinJavaRuntime (#4 class roots, #4 source roots)",
+      "numberOfScannedFiles" : 1431,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 1431,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "filesFullyIndexedByInfrastructureExtensions" : [ ],
+      "statusTime" : 216316585,
+      "totalOneThreadTimeWithPauses" : 513289146,
+      "iterationAndScannersApplicationTime" : 224628168,
+      "filesCheckTime" : 288506408,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 61947973,
+      "timeIndexingWithoutContentViaInfrastructureExtension" : 30192272,
+      "roots" : [ ]
+    } ]
+  }
+}

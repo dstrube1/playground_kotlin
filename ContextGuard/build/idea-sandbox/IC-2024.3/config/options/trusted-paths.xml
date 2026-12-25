@@ -1,0 +1,9 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/Projects/playground_kotlin/ContextGuardTest" value="true" />
+      </map>
+    </option>
+  </component>
+</application>
