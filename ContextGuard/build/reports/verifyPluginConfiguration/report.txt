@@ -1,5 +1,0 @@
-- The Java configuration specifies targetCompatibility=23 but since-build='243' property requires targetCompatibility='21'.
-- The Kotlin configuration specifies jvmTarget='23' but since-build='243' property requires jvmTarget='21'.
-- The Java configuration specifies targetCompatibility='23' but IntelliJ Platform '2024.3' requires targetCompatibility='21'.
-- The Kotlin configuration specifies jvmTarget='23' but IntelliJ Platform '2024.3' requires jvmTarget='21'.
-- The dependency on the Kotlin Standard Library (stdlib) is automatically added when using the Gradle Kotlin plugin and may conflict with the version provided with the IntelliJ Platform, see: https://jb.gg/intellij-platform-kotlin-stdlib

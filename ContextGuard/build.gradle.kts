@@ -33,12 +33,12 @@ java {
 kotlin {
     jvmToolchain(24)
     compilerOptions {
-        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_23)
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21)
     }
 }
 
 tasks.withType<JavaCompile>().configureEach {
-    options.release.set(23)
+    options.release.set(21)
 }
 
 intellijPlatform {

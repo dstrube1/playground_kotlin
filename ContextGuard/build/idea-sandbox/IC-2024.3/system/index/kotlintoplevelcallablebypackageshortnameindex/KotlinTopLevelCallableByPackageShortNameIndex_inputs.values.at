@@ -1,12 +1,0 @@
-xOfindexOfFirstindexOfLastlastlastIndexOf
-lastOrNullrandomrandomOrNullsinglesingleOrNulldropdropLastdropLastWhile	dropWhilefilterfilterIndexedfilterIndexedTofilterIsInstancefilterIsInstanceTo	filterNotfilterNotNullfilterNotNullTofilterNotTofilterToslice
-sliceArraytaketakeLasttakeLastWhile	takeWhilereversereversedreversedArrayshufflesortBysortByDescendingsortDescendingsortedsortedArraysortedArrayDescendingsortedArrayWithsortedBysortedByDescendingsortedDescending
-sortedWithasListcontentDeepEqualscontentDeepHashCodecontentDeepToStringcontentEqualscontentHashCodecontentToStringcopyIntocopyOfcopyOfRangefillindicesisEmpty
-isNotEmpty	lastIndexplusplusElementsortsortWithtoBooleanArraytoByteArraytoCharArraytoDoubleArraytoFloatArray
-toIntArraytoLongArraytoShortArraytoTypedArray	associateassociateByassociateByToassociateToassociateWithassociateWithTotoCollection	toHashSettoListtoMutableListtoSetflatMapflatMapIndexedflatMapIndexedTo	flatMapTogroupBy	groupByTo
-groupingBymap
-mapIndexedmapIndexedNotNullmapIndexedNotNullTomapIndexedTo
-mapNotNullmapNotNullTomapTo	withIndexdistinct
-distinctBy	intersectsubtracttoMutableSetunionallanycountfoldfoldIndexed	foldRightfoldRightIndexedforEachforEachIndexedmaxmaxBymaxByOrNullmaxOfmaxOfOrNull	maxOfWithmaxOfWithOrNull	maxOrNullmaxWithmaxWithOrNullminminByminByOrNullminOfminOfOrNull	minOfWithminOfWithOrNull	minOrNullminWithminWithOrNullnoneonEachonEachIndexedreducereduceIndexedreduceIndexedOrNullreduceOrNullreduceRightreduceRightIndexedreduceRightIndexedOrNullreduceRightOrNullrunningFoldrunningFoldIndexedrunningReducerunningReduceIndexedscanscanIndexedsumBysumByDoublesumOfrequireNoNulls	partitionzipjoinTojoinToString
-asIterable
-asSequenceaveragesumkotlin.collections

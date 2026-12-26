@@ -24,3 +24,13 @@ Once these files are in place, open a terminal in the project root and run:
 > ./gradlew runIde
 
 This builds the plugin and launches a sandboxed IntelliJ IDEA window where you can open any file, press Alt+Shift+G (or right-click -> Fix & Verify with PSI Context), and watch the trace appear in the ContextGuard Trace tool window.
+
+In the project where this plugin is to be used, first confirm the plugin is installed:
+> Preferences -> Plugins -> Installed
+> Confirm ContextGuard Agent is installed and enabled
+
+Then execute the Action:
+```
+Command + Shift + A
+```
+Then enter "Fix & Verify with PSI Context"

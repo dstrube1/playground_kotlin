@@ -4,7 +4,8 @@
  *
  * Two functions:
  * one that triggers the plugin's fail → retry → pass loop
- * (wait until you see the TODO: marker in the DemoDeterministicLlmClient!)
+ * (wait until you see the TODO:
+ * marker in the DemoDeterministicLlmClient!)
  *
  * and one clean function so you can see the difference in PSI context size vs. the full file.
  */
